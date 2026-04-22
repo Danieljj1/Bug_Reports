@@ -1,0 +1,63 @@
+# Bug Report: Remove Button Does Not Function on Inventory Page
+
+**Bug ID:** BUG-005
+**Date Found:** 2026-04-19
+**Reported By:** Daniel Harris-Jordan
+**App / Module:** Products / Inventory Page
+**Environment:**
+
+- Browser: Microsoft Edge (latest)
+- OS: Windows 11
+- URL: https://www.saucedemo.com/inventory.html
+
+---
+
+## Severity
+
+- [ ] Critical - App crashes or core feature is completely broken
+- [x] Major - Feature broken but workaround exists
+- [ ] Minor - Small functional issue with low impact
+- [ ] Trivial - Cosmetic or UI issue
+
+## Status
+
+- [x] Open
+- [ ] In Progress
+- [ ] Resolved
+- [ ] Won't Fix
+
+---
+
+## Description
+
+After adding a product to the cart on the inventory page, the Remove button that replaces the Add to Cart button does not function when logged in as problem_user. Clicking it has no effect.
+
+---
+
+## Steps to Reproduce
+
+1. Go to https://www.saucedemo.com
+2. Log in with username `problem_user` and password `secret_sauce`
+3. Click Add to Cart on any product
+4. Observe the button change to Remove
+5. Click the Remove button
+
+---
+
+## Expected Result
+
+Clicking Remove should remove the item from the cart and restore the Add to Cart button.
+
+## Actual Result
+
+Clicking Remove does nothing. The item remains in the cart and the button does not change back.
+
+---
+
+## Screenshots / Recording
+
+---
+
+## Notes
+
+Items can still be removed from within the cart page itself, confirming this is isolated to the Remove button on the inventory page.

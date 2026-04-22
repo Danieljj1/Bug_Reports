@@ -1,0 +1,66 @@
+# Bug Report: Name Fields Accept Special Characters Without Validation
+
+**Bug ID:** BUG-001
+**Date Found:** 2026-04-18
+**Reported By:** Daniel Harris-Jordan
+**App / Module:** PIM / Personal Details
+**Environment:**
+
+- Browser: Microsoft Edge (latest)
+- OS: Windows 11
+- URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/382
+
+---
+
+## Severity
+
+- [ ] Critical - App crashes or core feature is completely broken
+- [ ] Major - Feature broken but workaround exists
+- [x] Minor - Small functional issue with low impact
+- [ ] Trivial - Cosmetic or UI issue
+
+## Status
+
+- [x] Open
+- [ ] In Progress
+- [ ] Resolved
+- [ ] Won't Fix
+
+---
+
+## Description
+
+The First Name and Last Name fields in Personal Details accept special characters and numbers as valid input. No validation error is shown and the data is saved successfully.
+
+---
+
+## Steps to Reproduce
+
+1. Log in as Admin at https://opensource-demo.orangehrmlive.com
+2. Navigate to PIM > Employee List
+3. Click on any employee to open their profile
+4. Go to the Personal Details tab
+5. Clear the First Name field and enter `!!!###@@@`
+6. Click Save
+
+---
+
+## Expected Result
+
+The form should display a validation error stating that the name field only accepts letters, hyphens, and apostrophes. The data should not be saved.
+
+## Actual Result
+
+The special characters are accepted without any validation error and the record is saved successfully.
+
+---
+
+## Screenshots / Recording
+
+![Name field accepting special characters](./screenshots/bug-001.png)
+
+---
+
+## Notes
+
+The same issue is present on both the First Name and Last Name fields. Middle Name field may also be affected and should be tested.

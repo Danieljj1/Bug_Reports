@@ -1,0 +1,63 @@
+# Bug Report: All Product Images Display a Dog Instead of the Correct Product Image
+
+**Bug ID:** BUG-004
+**Date Found:** 2026-04-18
+**Reported By:** Daniel Harris-Jordan
+**App / Module:** Products / Inventory Page
+**Environment:**
+
+- Browser: Microsoft Edge (latest)
+- OS: Windows 11
+- URL: https://www.saucedemo.com/inventory.html
+
+---
+
+## Severity
+
+- [ ] Critical - App crashes or core feature is completely broken
+- [ ] Major - Feature broken but workaround exists
+- [ ] Minor - Small functional issue with low impact
+- [x] Trivial - Cosmetic or UI issue
+
+## Status
+
+- [x] Open
+- [ ] In Progress
+- [ ] Resolved
+- [ ] Won't Fix
+
+---
+
+## Description
+
+All product images on the inventory page display a photo of a dog instead of the correct product image when logged in as problem_user.
+
+---
+
+## Steps to Reproduce
+
+1. Go to https://www.saucedemo.com
+2. Log in with username `problem_user` and password `secret_sauce`
+3. Observe the product images on the inventory page
+
+---
+
+## Expected Result
+
+Each product should display an image that corresponds to the product being sold.
+
+## Actual Result
+
+Every product displays the same image of a dog regardless of the product name.
+
+---
+
+## Screenshots / Recording
+
+![All products showing a dog image instead of product photos](./screenshots/bug-004.png)
+
+---
+
+## Notes
+
+This issue appears to be isolated to the problem_user account. The standard_user account displays correct product images.

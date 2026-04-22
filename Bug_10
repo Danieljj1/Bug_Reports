@@ -1,0 +1,63 @@
+# Bug Report: Cart Icon Incorrectly Positioned and Slanted in Navigation Bar
+
+**Bug ID:** BUG-010
+**Date Found:** 2026-04-19
+**Reported By:** Daniel Harris-Jordan
+**App / Module:** Navigation / All Pages
+**Environment:**
+
+- Browser: Microsoft Edge (latest)
+- OS: Windows 11
+- URL: https://www.saucedemo.com/inventory.html
+
+---
+
+## Severity
+
+- [ ] Critical - App crashes or core feature is completely broken
+- [ ] Major - Feature broken but workaround exists
+- [ ] Minor - Small functional issue with low impact
+- [x] Trivial - Cosmetic or UI issue
+
+## Status
+
+- [x] Open
+- [ ] In Progress
+- [ ] Resolved
+- [ ] Won't Fix
+
+---
+
+## Description
+
+The cart icon in the top right navigation bar appears slanted and sits lower than its expected position when logged in as visual_user.
+
+---
+
+## Steps to Reproduce
+
+1. Go to https://www.saucedemo.com
+2. Log in with username `visual_user` and password `secret_sauce`
+3. Observe the cart icon in the top right corner of the navigation bar
+
+---
+
+## Expected Result
+
+The cart icon should be properly aligned and positioned consistently within the navigation bar, matching its appearance on other user accounts.
+
+## Actual Result
+
+The icon appears lower than expected and is displayed at a slanted angle rather than its correct upright position.
+
+---
+
+## Screenshots / Recording
+
+![Cart icon displayed at incorrect angle and position in navigation bar](./screenshots/bug-010.png)
+
+---
+
+## Notes
+
+The misalignment is visible across all pages when logged in as visual_user. The standard_user and problem_user accounts display the icon correctly, suggesting this is isolated to the visual_user account.

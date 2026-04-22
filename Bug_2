@@ -1,0 +1,63 @@
+# Bug Report: Employee_id Field Accepts Letters and Special Characters Without Validation
+
+**Bug ID:** BUG-002
+**Date Found:** 2026-04-18
+**Reported By:** Daniel Harris-Jordan
+**App / Module:** PIM / Add Employee
+**Environment:**
+
+- Browser: Microsoft Edge (latest)
+- OS: Windows 11
+- URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/382
+
+---
+
+## Severity
+
+- [ ] Critical - App crashes or core feature is completely broken
+- [ ] Major - Feature broken but workaround exists
+- [x] Minor - Small functional issue with low impact
+- [ ] Trivial - Cosmetic or UI issue
+
+## Status
+
+- [x] Open
+- [ ] In Progress
+- [ ] Resolved
+- [ ] Won't Fix
+
+---
+
+## Description
+
+The empoloyee id field on the add employee page accepts letters and special characters when it should exlusively be numbers. No validation error is shown and the data is saved successfully.
+
+---
+
+## Steps to Reproduce
+
+1. Log in as Admin at https://opensource-demo.orangehrmlive.com
+2. Navigate to PIM > Employee List
+3. Click + Add (add employee)
+4. Clear the Employee id field and enter `e!`
+5. Click Save
+
+---
+
+## Expected Result
+
+The form should display a validation error stating that the employee id field only accepts numbers. The data should not be saved.
+
+## Actual Result
+
+The letters and special characters are accepted without any validation error and the record is saved successfully.
+
+---
+
+## Screenshots / Recording
+
+![Employee id field accepting letters and special characters](./screenshots/bug-002.png)
+
+---
+
+## Notes

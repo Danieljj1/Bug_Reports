@@ -1,0 +1,63 @@
+# Bug Report: Sort Dropdown Arrow Button Does Not Respond to Clicks
+
+**Bug ID:** BUG-007
+**Date Found:** 2026-04-19
+**Reported By:** Daniel Harris-Jordan
+**App / Module:** Products / Inventory Page
+**Environment:**
+
+- Browser: Microsoft Edge (latest)
+- OS: Windows 11
+- URL: https://www.saucedemo.com/inventory.html
+
+---
+
+## Severity
+
+- [ ] Critical - App crashes or core feature is completely broken
+- [x] Major - Feature broken but workaround exists
+- [ ] Minor - Small functional issue with low impact
+- [ ] Trivial - Cosmetic or UI issue
+
+## Status
+
+- [x] Open
+- [ ] In Progress
+- [ ] Resolved
+- [ ] Won't Fix
+
+---
+
+## Description
+
+The triangle arrow button on the sort dropdown does not respond to clicks on the inventory page. The button appears interactive, changing the cursor to a pointer on hover, but clicking it has no effect. This occurs across all user accounts.
+
+---
+
+## Steps to Reproduce
+
+1. Go to https://www.saucedemo.com
+2. Log in with any valid account
+3. On the inventory page, hover over the triangle arrow on the right side of the sort dropdown and observe the cursor change to a pointer
+4. Click the triangle arrow
+5. Observe the result
+
+---
+
+## Expected Result
+
+Clicking the triangle arrow should open the dropdown and display all available sort options, consistent with its appearance as a clickable element.
+
+## Actual Result
+
+Clicking the triangle arrow has no effect. The dropdown does not open despite the cursor indicating the element is interactive.
+
+---
+
+## Screenshots / Recording
+
+---
+
+## Notes
+
+The text label portion of the same dropdown opens the sort options successfully, confirming a workaround exists. The cursor change on hover creates a misleading affordance, suggesting the arrow is functional when it is not. Confirmed across standard_user and problem_user accounts.

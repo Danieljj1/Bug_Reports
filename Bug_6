@@ -1,0 +1,62 @@
+# Bug Report: Product Links Navigate to Incorrect Product Pages
+
+**Bug ID:** BUG-006
+**Date Found:** 2026-04-19
+**Reported By:** Daniel Harris-Jordan
+**App / Module:** Products / Inventory Page
+**Environment:**
+
+- Browser: Microsoft Edge (latest)
+- OS: Windows 11
+- URL: https://www.saucedemo.com/inventory.html
+
+---
+
+## Severity
+
+- [ ] Critical - App crashes or core feature is completely broken
+- [x] Major - Feature broken but workaround exists
+- [ ] Minor - Small functional issue with low impact
+- [ ] Trivial - Cosmetic or UI issue
+
+## Status
+
+- [x] Open
+- [ ] In Progress
+- [ ] Resolved
+- [ ] Won't Fix
+
+---
+
+## Description
+
+Clicking on a product name or image on the inventory page navigates to the wrong product detail page when logged in as problem_user.
+
+---
+
+## Steps to Reproduce
+
+1. Go to https://www.saucedemo.com
+2. Log in with username `problem_user` and password `secret_sauce`
+3. Click on any product name or image on the inventory page
+4. Observe the product detail page that loads
+
+---
+
+## Expected Result
+
+Clicking a product should navigate to the detail page for that specific product, showing the correct name, description, image, and price.
+
+## Actual Result
+
+The product detail page displays incorrect product information that does not match the product that was clicked.
+
+---
+
+## Screenshots / Recording
+
+---
+
+## Notes
+
+Tested on multiple products, all navigate to incorrect detail pages. This issue appears isolated to the problem_user account.
